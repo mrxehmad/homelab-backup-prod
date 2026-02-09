@@ -1,0 +1,36 @@
+# Logs
+*.log
+logs/
+/var/log/
+
+# Rclone configuration (contains credentials)
+rclone.conf
+.rclone.conf
+
+# Personal configuration files
+config.local.sh
+*.local
+
+# Backup directories
+backups/
+snapshots/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS generated files
+Thumbs.db
+.Spotlight-V100
+.Trashes
